@@ -400,8 +400,11 @@ sup {
 }
 
 .btn-gold:disabled,
-.btn-gold[aria-disabled="true"] {
-  opacity: 0.6;
+.btn-gold[aria-disabled="true"],
+.btn-gold:disabled:hover,
+.btn-gold[aria-disabled="true"]:hover {
+  background: var(--gold);
+  color: #6b6b6b;
   cursor: not-allowed;
   transform: none;
 }
@@ -606,6 +609,16 @@ a.product-card:hover {
 
 .section--dark .gadget-disclaimer {
   color: rgba(255, 255, 255, 0.7);
+}
+
+/* Replaces an order/sign-up button once that option has closed */
+.closed-notice {
+  font-style: italic;
+  color: var(--green-900);
+}
+
+.section--dark .closed-notice {
+  color: var(--white);
 }
 
 /* ---------- Board members (contact) ---------- */
