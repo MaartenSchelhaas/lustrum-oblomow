@@ -399,6 +399,18 @@ sup {
   transform: translateY(-1px);
 }
 
+/* Long labels stay on one line; on very narrow screens the text shrinks
+   instead of the button growing or wrapping. */
+.btn-long-label {
+  white-space: nowrap;
+}
+
+@media (max-width: 360px) {
+  .btn-long-label {
+    font-size: 0.85rem;
+  }
+}
+
 .btn-gold:disabled,
 .btn-gold[aria-disabled="true"],
 .btn-gold:disabled:hover,
